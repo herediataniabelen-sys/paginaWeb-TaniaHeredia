@@ -1,0 +1,145 @@
+
+body {
+    background-color: #1b4761ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-image: url('portada.jpeg'); 
+    background-size: cover;               
+    background-position: center;
+    text-align: center;                   
+    padding: 20px;
+}
+
+header img {
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+    vertical-align: middle;
+    border: 3px solid #00acc1;  
+    border-radius: 50%;          
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+section {
+    background-color: #ffffff; 
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid #210cdbff;  
+}
+
+img {
+    width: 300px;
+    height: 200px;
+    margin: 10px;
+    border-radius: 10px;
+    border: 3px solid #3007e9ff;
+    display: inline;            
+}
+
+
+h1 {
+    color: #0509f5ff;
+    text-align: center;
+    font-weight: bold;
+}
+
+h2 {
+    color: #2905f1ff;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.titulo-destacado {
+    color: #ff6600;
+    font-weight: bold;
+    border-bottom: 2px solid #ff6600;
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+
+input[type="text"], input[type="email"], textarea {
+    padding: 5px;
+    border: 2px solid #00acc1;
+    border-radius: 5px;
+    width: 250px;
+}
+
+footer {
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+}
+
+p.uppercase {
+    text-transform: uppercase;
+}
+
+.block {
+    display: block;
+}
+
+.inline {
+    display: inline;
+}
+
+.none {
+    display: none;
+}
+
+.invisible {
+    visibility: hidden;
+}
+
+.float-left {
+    float: left;
+}
+
+.float-right {
+    float: right;
+}
+
+.float-none {
+    float: none;
+}
+
+.float-inline-start {
+    float: inline-start;
+}
+
+.float-inline-end {
+    float: inline-end;
+}
+
+.float-revert {
+    float: revert;
+}
+
+.float-inherit {
+    float: inherit;
+}
+
+.float-revert-layer {
+    float: revert-layer;
+}
